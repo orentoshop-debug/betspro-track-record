@@ -1,11 +1,11 @@
 # BETSPRO Track Record
 
-Every settled Analysts' Pick published by [BETSPRO](https://betspro.online), a free football and basketball analytics site. Wins and losses, appended automatically once a day by a GitHub Action (`update.py`) that reads the public record. Rows are never rewritten, so the commit history of this repository is an independent, dated copy of the record.
+Every settled Analysts' Pick published by [BETSPRO](https://betspro.online), a free football and basketball analytics site. Wins and losses, appended automatically every hour by a GitHub Action (`update.py`) that reads the public record. Rows are never rewritten, so the commit history of this repository is an independent, dated copy of the record.
 
 ## Files
 
 - `picks.csv`: one row per settled pick: id, published time (ms and UTC), kick-off, sport, competition, match, pick, book, odds, model probability, score, outcome (won / lost / void), previous seal, seal.
-- `update.py`: the daily job that appends new settled picks.
+- `update.py`: the hourly job that appends new settled picks.
 - `verify.py`: recomputes every seal and follows the chain. Run `python3 verify.py`.
 
 ## How the seals work
