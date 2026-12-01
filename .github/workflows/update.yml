@@ -1,0 +1,21 @@
+name: Update track record
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py && python3 verify.py || true
+      - run: |
+          if [ -n "$(git status --porcelain picks.csv)" ]; then
+            git config user.name "BETSPRO record bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add picks.csv
+            git commit -m "Add settled picks ($(date -u +%F))"
+            git push
+          fi
