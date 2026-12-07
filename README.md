@@ -19,9 +19,13 @@ seal = first 16 hex characters of
 
 Because every seal includes the previous one, a pick cannot be changed without its seal failing, and a removed pick leaves a gap that `verify.py` reports. The `book` column is only part of the seal input; BETSPRO does not recommend any bookmaker.
 
-## Known gaps (beta, November 2026)
+## Known gaps
 
-During the first weeks of the record, 7 test picks were removed from the live record: 2 picks from 16 November, 3 from 23 November and 2 from 27 November 2026. All 7 were lost. Their removal is visible as gaps in the seal chain, and `verify.py` lists them. No pick has been removed since 1 December 2026, and every pick from that date forms an unbroken chain.
+During the first weeks of the record, 7 test picks were removed from the live record: 2 picks from 16 November, 3 from 23 November and 2 from 27 November 2026. All 7 were lost.
+
+On 7 December 2026, 6 more picks were removed at the owner's request as test picks: Bologna – Roma (AS Roma to win, 4 Dec), Monza – Como (BTTS Yes, 5 Dec), Nottingham Forest – Brighton (BTTS Yes, 5 Dec), Lazio – Atalanta (Under 3.5, 6 Dec), Newcastle – Sunderland (Newcastle to win, 6 Dec) and Juventus – Udinese (Udinese +1.5, 6 Dec). All 6 were lost. They remain visible in this repository's commit history.
+
+Every removal is visible as a gap in the seal chain, and `verify.py` lists them.
 
 ## Summary and method
 
