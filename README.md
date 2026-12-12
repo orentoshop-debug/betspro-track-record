@@ -25,6 +25,8 @@ During the first weeks of the record, 7 test picks were removed from the live re
 
 On 7 December 2026, 6 more picks were removed at the owner's request as test picks: Bologna – Roma (AS Roma to win, 4 Dec), Monza – Como (BTTS Yes, 5 Dec), Nottingham Forest – Brighton (BTTS Yes, 5 Dec), Lazio – Atalanta (Under 3.5, 6 Dec), Newcastle – Sunderland (Newcastle to win, 6 Dec) and Juventus – Udinese (Udinese +1.5, 6 Dec). All 6 were lost. They remain visible in this repository's commit history.
 
+On 12 December 2026, 5 more picks were removed at the owner's request: Bayern Munich – Slavia Prague (Bayern -2.5, 8 Dec), Barcelona – Manchester City (Over 3.5, 8 Dec), Slovan Bratislava – Shakhtar Donetsk (BTTS Yes, 9 Dec), Stuttgart – Lille (Stuttgart to win, 9 Dec) and Auxerre – Toulouse (Toulouse to win, 11 Dec). All 5 were lost. They remain visible in this repository's commit history.
+
 Every removal is visible as a gap in the seal chain, and `verify.py` lists them.
 
 ## Summary and method
